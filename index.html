@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIVOT P1-10K — Carga. Sostiene. Te acompaña.</title>
+<meta name="description" content="ReVault Labs, S.A.: PIVOT P1-10K, un powerbank MagSafe de 10,000 mAh con pata plegable que carga el teléfono y lo sostiene en un solo cuerpo. Proyecto final de GRTIC, UTP.">
+<meta name="theme-color" content="#0b0c0f">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#inicio" aria-label="ReVault Labs, inicio">
+    <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#logo-mark"/></svg>
+    <span>ReVault<em>Labs</em></span>
+  </a>
+  <nav class="nav__links" id="navLinks" aria-label="Principal">
+    <a href="#reversible">Reversible</a>
+    <a href="#producto">Producto</a>
+    <a href="#compatibilidad">Compatibilidad</a>
+    <a href="#mercado">Mercado</a>
+    <a href="#publicidad">Publicidad</a>
+    <a href="#empresa">Empresa</a>
+    <a href="#presupuesto">Presupuesto</a>
+    <a href="#kpis">KPIs</a>
+    <a href="#equipo">Equipo</a>
+  </nav>
+  <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+</header>
+
+<!-- sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo-mark" viewBox="0 0 32 32">
+      <rect x="2" y="2" width="28" height="28" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M9 17a7 7 0 1 1 2.4 5.3" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M6.6 14.6 9.2 18l3.4-2.4" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="16" cy="16" r="2.2" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 5 14h6l-1 8 8-12h-6z" fill="currentColor"/></symbol>
+    <symbol id="i-cable" viewBox="0 0 24 24"><path d="M9 3v4M15 3v4M7 7h10v4a5 5 0 0 1-10 0zM12 16v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-magnet" viewBox="0 0 24 24"><path d="M5 4v9a7 7 0 0 0 14 0V4h-4v9a3 3 0 0 1-6 0V4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5 8h4M15 8h4" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0 4.8 4.8l-9.3 9.3a2.1 2.1 0 0 1-3-3l9.3-9.3a4 4 0 0 0-1.8-1.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-stand" viewBox="0 0 24 24"><path d="M7 3l5 9m0 0 5 9M12 12 4 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-recycle" viewBox="0 0 24 24"><path d="M7 7h8l-2-3M17 17H9l2 3M4 12l3-5M20 12l-3 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<main id="contenido">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow reveal"><span class="dot"></span> Proyecto final · GRTIC · UTP</p>
+      <h1 class="hero__title">
+        <span class="line"><span>Carga.</span></span>
+        <span class="line"><span>Sostiene.</span></span>
+        <span class="line"><span class="accent">Te acompaña.</span></span>
+      </h1>
+      <p class="hero__lead reveal">
+        <strong>PIVOT P1-10K</strong> es un powerbank MagSafe de 10,000 mAh con pata plegable de metal. Se pega al teléfono con imán, carga sin cable y se abre como soporte: un solo cuerpo para quien hoy lleva cargador, cable y trípode por separado.
+      </p>
+      <div class="hero__cta reveal">
+        <a class="btn btn--primary" href="#producto">Ver el producto</a>
+        <a class="btn btn--ghost" href="#reversible">Qué es «reversible»</a>
+      </div>
+      <p class="hero__slogan reveal">«Un solo gesto: de cargador a soporte.»</p>
+    </div>
+
+    <div class="hero__visual reveal" aria-label="Imagen del PIVOT P1-10K">
+      <div class="stage stage--photo">
+        <img class="stage__photo" src="assets/img/hero.jpg" alt="PIVOT P1-10K pegado a un iPhone con la pata abierta, sobre agua oscura" width="1600" height="1067">
+
+        <div class="chip chip--a"><svg><use href="#i-bolt"/></svg> Qi2 · 10,000 mAh</div>
+        <div class="chip chip--b"><svg><use href="#i-cable"/></svg> Cable USB-C desmontable</div>
+        <div class="chip chip--c"><svg><use href="#i-stand"/></svg> Modo trípode</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <ul class="statband reveal">
+      <li><b data-count="10000" data-format="n">0</b><span>mAh de batería</span></li>
+      <li><b data-count="25" data-suffix=" W">0</b><span>carga inalámbrica máxima en iPhone 17 (Qi2.2)</span></li>
+      <li><b data-count="2">0</b><span>orientaciones del soporte: horizontal y vertical</span></li>
+      <li><b data-count="18" data-suffix=" meses">0</b><span>de garantía</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ POR QUÉ ============ -->
+<section class="sec" id="problema">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow reveal">El problema</p>
+      <h2 class="reveal">Cargar, sostener y llevar: tres piezas para un mismo problema</h2>
+      <p class="sec__sub reveal">Hoy el mercado las vende por separado.</p>
+    </header>
+    <div class="cards3">
+      <article class="card reveal">
+        <svg class="card__ic"><use href="#i-bolt"/></svg>
+        <h3>Energía</h3>
+        <p>Grabar, transmitir y hacer videollamadas gasta batería. El mismo cuerpo que sostiene el teléfono debe alimentarlo.</p>
+      </article>
+      <article class="card reveal">
+        <svg class="card__ic"><use href="#i-stand"/></svg>
+        <h3>Estabilidad</h3>
+        <p>Videollamadas y videos de escritorio piden un soporte. El Laboratorio 2 encontró soportes básicos, que no se perciben resistentes ni prácticos para uso prolongado.</p>
+      </article>
+      <article class="card reveal">
+        <svg class="card__ic"><use href="#i-cable"/></svg>
+        <h3>Menos accesorios</h3>
+        <p>Hoy el creador o el profesional remoto lleva cargador, cable y trípode. Un solo gesto convierte el cargador en soporte, y el cable USB-C desmontable carga otros dispositivos.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVERSIBLE ============ -->
+<section class="sec sec--tint" id="reversible">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow reveal">Concepto</p>
+      <h2 class="reveal">Qué significa «reversible» en este proyecto</h2>
+      <p class="sec__sub reveal">
+        La computación reversible parte de Landauer (1961): borrar un bit cuesta energía y genera calor, así que se busca computar sin borrar información. ReVault <strong>no vende chips reversibles</strong>; aplica la misma idea, «nada se pierde y todo se puede deshacer», a cuatro capas del producto.
+      </p>
+    </header>
+
+    <div class="layers" id="layers">
+      <div class="layers__tabs" role="tablist" aria-label="Capas reversibles">
+        <button role="tab" class="is-on" aria-selected="true" data-i="0"><span>01</span> Energía</button>
+        <button role="tab" aria-selected="false" data-i="1"><span>02</span> Hardware</button>
+        <button role="tab" aria-selected="false" data-i="2"><span>03</span> Uso</button>
+        <button role="tab" aria-selected="false" data-i="3"><span>04</span> Fin de vida</button>
+      </div>
+      <div class="layers__panel" id="layersPanel" aria-live="polite">
+        <div class="layers__glyph" id="layersGlyph" aria-hidden="true"></div>
+        <div>
+          <p class="layers__what" id="layersWhat"></p>
+          <h3 id="layersTitle"></h3>
+          <p id="layersHow"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCTO ============ -->
+<section class="sec" id="producto">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow reveal">El producto</p>
+      <h2 class="reveal">PIVOT P1-10K</h2>
+      <p class="sec__sub reveal">Un accesorio magnético que carga el teléfono y lo sostiene, todo en un solo cuerpo. Las cifras son <strong>especificaciones objetivo del prototipo</strong>, no medidas de un equipo terminado.</p>
+    </header>
+
+    <div class="split">
+      <div class="specs reveal">
+        <dl>
+          <div><dt>Batería</dt><dd>10,000 mAh (unos 37 Wh a 3.7 V) con protección contra sobrecarga y sobrecalentamiento</dd></div>
+          <div><dt>Carga inalámbrica</dt><dd>Qi2 magnética. El iPhone 17 admite hasta 25 W con Qi2.2; los modelos anteriores, menos</dd></div>
+          <div><dt>Cable</dt><dd>Cable USB-C trenzado y desmontable, para cargar otros dispositivos de forma independiente</dd></div>
+          <div><dt>Soporte</dt><dd>Pata plegable de metal, horizontal y vertical</dd></div>
+          <div><dt>Puerto USB-C</dt><dd>Entrada y salida de energía (PD) y carga de paso: se cargan batería y teléfono a la vez</dd></div>
+          <div><dt>Indicadores</dt><dd>LED de nivel de batería con forma de huella de pata, en escala de 20 a 100 %</dd></div>
+          <div><dt>Seguridad</dt><dd>Protección contra sobrecarga y sobrecalentamiento</dd></div>
+          <div><dt>Peso y espesor</dt><dd>Por definir al medir el prototipo</dd></div>
+        </dl>
+      </div>
+
+      <div class="demo reveal">
+        <div class="stage stage--demo">
+        <svg class="pivot" id="pivotSvg" viewBox="0 0 520 440" role="img" aria-labelledby="pivotT pivotD">
+          <title id="pivotT">PIVOT P1-10K en modo trípode</title>
+          <desc id="pivotD">Un teléfono apoyado sobre una mesa, sostenido por el powerbank magnético con la pata plegable abierta.</desc>
+          <defs>
+            <linearGradient id="gSlab" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#2b2e35"/><stop offset="1" stop-color="#1a1c21"/>
+            </linearGradient>
+            <linearGradient id="gPhone" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#3a3d45"/><stop offset="1" stop-color="#16171b"/>
+            </linearGradient>
+            <linearGradient id="gScreen" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#0d1a22"/><stop offset="1" stop-color="#1d2b36"/>
+            </linearGradient>
+            <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="10"/></filter>
+          </defs>
+
+          <!-- sombra en la mesa -->
+          <ellipse cx="270" cy="408" rx="190" ry="14" fill="#000" opacity=".55" filter="url(#soft)"/>
+          <line x1="20" y1="404" x2="500" y2="404" stroke="#2a2d34" stroke-width="2"/>
+
+          <!-- todo el conjunto inclinado -->
+          <g class="tw">
+          <g id="tilt" transform="translate(150 404)">
+            <!-- teléfono (vista lateral/frontal) -->
+            <rect x="-86" y="-318" width="172" height="318" rx="20" fill="url(#gPhone)" stroke="#4a4e58" stroke-width="1.5"/>
+            <rect x="-77" y="-308" width="154" height="298" rx="13" fill="url(#gScreen)"/>
+            <!-- pantalla: viewfinder de grabación -->
+            <g class="rec">
+              <circle cx="-56" cy="-286" r="4.5" fill="#ff4d3d"/>
+              <text x="-46" y="-281" fill="#cfd6dd" font-size="11" font-family="ui-monospace,Menlo,monospace">REC</text>
+              <rect x="-64" y="-250" width="128" height="1" fill="#ffffff" opacity=".08"/>
+              <path d="M-52-232h14M-52-232v14M52-232H38M52-232v14M-52-52h14M-52-52v-14M52-52H38M52-52v-14" stroke="#cfd6dd" stroke-width="1.6" fill="none" opacity=".55"/>
+              <circle cx="0" cy="-142" r="26" fill="none" stroke="var(--accent)" stroke-width="2" opacity=".8"/>
+              <circle cx="0" cy="-142" r="4" fill="var(--accent)"/>
+            </g>
+          </g>
+
+          <!-- rayo de carga de paso (gira con el teléfono) -->
+          <g transform="translate(150 346)"><g class="bolt">
+            <circle r="34" fill="rgba(200,245,60,.14)" stroke="var(--accent)" stroke-width="2"/>
+            <path d="M5-20-14 3h11l-3 17 17-24H0z" fill="var(--accent)"/>
+          </g></g>
+
+          <!-- powerbank detrás del teléfono, pegado con imán -->
+          <g transform="translate(150 404)"><g class="pb">
+            <g id="slab">
+              <rect x="86" y="-262" width="34" height="212" rx="9" fill="url(#gSlab)" stroke="#4a4e58" stroke-width="1.5"/>
+              <!-- aro magnético -->
+              <circle cx="103" cy="-156" r="0" fill="none"/>
+              <!-- LEDs de batería -->
+              <g id="leds">
+                <rect class="led" x="97" y="-96" width="12" height="6" rx="2"/>
+                <rect class="led" x="97" y="-108" width="12" height="6" rx="2"/>
+                <rect class="led" x="97" y="-120" width="12" height="6" rx="2"/>
+                <rect class="led" x="97" y="-132" width="12" height="6" rx="2"/>
+                <rect class="led" x="97" y="-144" width="12" height="6" rx="2"/>
+              </g>
+              <rect x="98" y="-244" width="10" height="5" rx="2.5" fill="#0b0c0f" stroke="#4a4e58"/>
+              <text transform="translate(104 -176) rotate(-90)" fill="#8b919c" font-size="9" letter-spacing="2" font-family="ui-sans-serif,system-ui,sans-serif" text-anchor="middle">PIVOT</text>
+            </g>
+            <!-- pata plegable -->
+            <g id="leg" transform="translate(120 -150)">
+              <g class="leg__rot">
+                <rect x="-6" y="-5" width="136" height="10" rx="5" fill="#8b919c" stroke="#b9bfc9" stroke-width="1"/>
+                <circle cx="0" cy="0" r="7" fill="#1a1c21" stroke="#b9bfc9" stroke-width="1.5"/>
+              </g>
+            </g>
+          </g></g>
+          </g>
+
+        </svg>
+        </div>
+        <h3>Prueba el equipo</h3>
+        <div class="toggles">
+          <button class="tg is-on" id="tgStand" aria-pressed="true"><svg><use href="#i-stand"/></svg> Pata abierta</button>
+          <button class="tg" id="tgOrient" aria-pressed="false">Ángulo de apoyo</button>
+          <button class="tg" id="tgDetach" aria-pressed="false"><svg><use href="#i-magnet"/></svg> Separar el imán</button>
+          <button class="tg" id="tgCharge" aria-pressed="false"><svg><use href="#i-bolt"/></svg> Carga de paso</button>
+        </div>
+        <p class="demo__hint" id="demoHint">Usa los botones y mira la ilustración: la pata se pliega y se abre, el equipo se despega del teléfono sin herramientas y la carga de paso llena el teléfono y la batería a la vez.</p>
+      </div>
+    </div>
+
+    <h3 class="subhead reveal">Un modelo, dos precios</h3>
+    <div class="prices prices--two">
+      <article class="price price--hot reveal">
+        <p class="price__tag">Preventa y lanzamiento</p>
+        <h4>PIVOT P1-10K</h4>
+        <p class="price__n"><span>US$</span><b data-count="39.99" data-dec="2">0</b></p>
+        <p class="price__sub">con ITBMS · sin ITBMS 37.37</p>
+        <ul><li>Grabado personalizado gratis</li><li>Cable USB-C desmontable</li><li>Margen bruto 33.1 %</li></ul>
+      </article>
+      <article class="price reveal">
+        <p class="price__tag">Precio regular</p>
+        <h4>PIVOT P1-10K</h4>
+        <p class="price__n"><span>US$</span><b data-count="44.99" data-dec="2">0</b></p>
+        <p class="price__sub">con ITBMS · sin ITBMS 42.05</p>
+        <ul><li>Garantía de 18 meses</li><li>Pata plegable de metal</li><li>Margen bruto 40.5 %</li></ul>
+      </article>
+    </div>
+    <div class="swatches reveal" aria-label="Colores disponibles">
+      <span><i style="background:#4b4f58"></i> Grafito</span>
+      <span><i style="background:#ecebe6"></i> Blanco Perla</span>
+      <span><i style="background:#1d2c4d"></i> Azul Medianoche</span>
+      <span><i style="background:linear-gradient(135deg,#e7c867,#a07f2a)"></i> Edición limitada en Oro</span>
+    </div>
+    <p class="note reveal">El Laboratorio 2 fijó el precio entre US$39.99 y US$44.99. El costo unitario de US$25 (celda de batería, bobina inalámbrica con imanes, soporte de metal, cable y empaque) es una estimación del equipo para un lote de volumen y todavía no tiene cotización de fabricante.</p>
+
+    <div class="origin reveal">
+      <figure class="origin__fig">
+        <img src="assets/img/pivot-03.jpg" alt="Render de PIVOT P1-10K pegado a un iPhone, en una mano" loading="lazy" width="600" height="549">
+      </figure>
+      <div>
+        <p class="eyebrow">Surgimiento</p>
+        <h3>De tres accesorios a uno solo</h3>
+        <p>Con el auge del contenido en redes sociales, las videollamadas de trabajo remoto y el uso constante del teléfono para grabar y fotografiar, los usuarios cargan cada vez más accesorios sueltos: cargador, cable y trípode.</p>
+        <p>De esa observación nace un powerbank magnético compatible con MagSafe que se pliega para convertirse en un soporte ajustable y elimina la necesidad de comprar un trípode por separado.</p>
+        <p class="origin__heat"><strong>Calor.</strong> La carga inalámbrica genera calor contra el teléfono. La mitigación prevista es un disipador de aluminio en la cara externa y un firmware que baja la potencia inalámbrica si la temperatura sube; hay que medirla en el prototipo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPATIBILIDAD ============ -->
+<section class="sec sec--tint" id="compatibilidad">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow reveal">Honestidad técnica</p>
+      <h2 class="reveal">¿Qué hace PIVOT P1-10K con tu teléfono?</h2>
+      <p class="sec__sub reveal">Decimos qué teléfonos son compatibles con el imán y la carga inalámbrica, y cuáles necesitan cable. Elige el tuyo.</p>
+    </header>
+
+    <div class="compat compat--two reveal">
+      <div class="compat__pick" role="radiogroup" aria-label="Tipo de teléfono">
+        <button role="radio" class="is-on" aria-checked="true" data-m="mag">
+          <b>iPhone con MagSafe o Qi2</b><span>imán + carga inalámbrica</span>
+        </button>
+        <button role="radio" aria-checked="false" data-m="nomag">
+          <b>Teléfono sin imanes o sin carga inalámbrica</b><span>solo cable USB-C</span>
+        </button>
+      </div>
+      <ul class="compat__list" id="compatList"></ul>
+      <div class="compat__speed">
+        <p id="compatTxt"></p>
+      </div>
+    </div>
+    <p class="note reveal">El iPhone 17 admite hasta 25 W con Qi2.2 y los modelos anteriores, menos (según Belkin). La potencia real de PIVOT P1-10K se definirá al medir el prototipo.</p>
+  </div>
+</section>
+
+<!-- ============ MERCADO ============ -->
+<section class="sec" id="mercado">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow reveal">Mercado</p>
+      <h2 class="reveal">Un mercado con soporte, y una apuesta por la robustez</h2>
+      <p class="sec__sub reveal">Ya existen powerbanks MagSafe de 10,000 mAh con soporte. Nuestra apuesta es una <strong>pata de metal robusta en doble orientación</strong>, un cable USB-C desmontable y garantía de 18 meses. Es una hipótesis del equipo que hay que probar con usuarios.</p>
+    </header>
+
+    <div class="tablewrap reveal">
+      <table class="tbl">
+        <thead><tr><th>Producto</th><th>Qué ofrece</th><th>Diferencia con PIVOT P1-10K</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://www.esrtech.com/products/qi2-magslim-power-bank-5k" target="_blank" rel="noopener">ESR HaloLock 10,000 mAh</a></td><td>Batería MagSafe con soporte</td><td>Ya incluye soporte: PIVOT compite en robustez, cable desmontable y garantía</td></tr>
+          <tr><td><a href="https://desertcart.sg/products/540207174-ugreen-magsafe-power-bank-10000mah-wireless-portable-charger-15w-kickstand" target="_blank" rel="noopener">UGREEN 10,000 mAh 15 W</a></td><td>Batería MagSafe con soporte</td><td>Ya incluye soporte: PIVOT compite en robustez, cable desmontable y garantía</td></tr>
+          <tr><td>Apple, Anker y Belkin</td><td>Baterías MagSafe de marcas establecidas</td><td>Ofrecen sobre todo la carga, o soportes muy básicos (según el Laboratorio 2)</td></tr>
+          <tr class="tbl__us"><td><strong>PIVOT P1-10K</strong></td><td>10,000 mAh + pata plegable de metal + cable USB-C desmontable</td><td>Carga y sostiene en un solo cuerpo reparable</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cards3 cards3--tight">
+      <article class="card reveal">
+        <h3>Población objetivo</h3>
+        <p>Jóvenes y adultos de 18 a 40 años, usuarios de iPhone, de nivel socioeconómico medio y medio-alto, en Panamá y luego en Centroamérica.</p>
+        <ol class="rank">
+          <li><b>1</b> Estudiantes universitarios.</li>
+          <li><b>2</b> Profesionales que hacen videollamadas de trabajo remoto.</li>
+          <li><b>3</b> Creadores de contenido digital.</li>
+        </ol>
+      </article>
+      <article class="card reveal">
+        <h3>Estrategias de mercado</h3>
+        <ul class="dots">
+          <li><strong>Contenido demostrativo:</strong> modo trípode, carga de paso y de cargador a soporte con un gesto.</li>
+          <li><strong>Early adopters:</strong> creadores y estudiantes con reseñas del caso de uso.</li>
+          <li><strong>Lanzamiento:</strong> preventa con grabado gratis y paquetes con cable o funda.</li>
+          <li><strong>Confianza:</strong> garantía de 18 meses y tabla de compatibilidad por modelo de teléfono.</li>
+          <li><strong>Historias reales:</strong> testimonios de uso diario: videollamadas, grabación y escritorio.</li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <h3>Producción y calidad</h3>
+        <ul class="dots">
+          <li>Línea Pivot Power Series, marca PIVOT, de ReVault Labs.</li>
+          <li>Aluminio y policarbonato reciclados, imanes de alta retención, celdas Li-ion de 10,000 mAh.</li>
+          <li>Pata plegable de metal en doble orientación, horizontal y vertical.</li>
+          <li>Colores: Grafito, Blanco Perla y Azul Medianoche, más edición limitada en Oro.</li>
+          <li>Resistencia a polvo y salpicaduras y prueba de carga en cada unidad.</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="slogans reveal">
+      <p class="slogans__main">«Carga. Sostiene. Te acompaña.»</p>
+      <p>«Tu energía, en el ángulo perfecto.»</p>
+      <p>«Un solo gesto: de cargador a soporte.»</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PUBLICIDAD ============ -->
+<section class="sec sec--tint" id="publicidad">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow reveal">Gestión de publicidad</p>
+      <h2 class="reveal">Un solo mensaje: «de cargador a soporte»</h2>
+      <p class="sec__sub reveal">Video corto para descubrir, reseñas para confiar y una tienda propia con atención por WhatsApp para cerrar la venta.</p>
+    </header>
+
+    <div class="plats">
+      <article class="plat reveal"><span class="plat__role">Descubrimiento</span><h4>TikTok e Instagram Reels</h4><p>Videos de 15 a 30 segundos: de cargador a soporte, el «modo trípode» y la carga de paso.</p></article>
+      <article class="plat reveal"><span class="plat__role">Confianza</span><h4>YouTube y Shorts</h4><p>Reseñas de creadores y pruebas de calor y de soporte.</p></article>
+      <article class="plat reveal"><span class="plat__role">Conversión</span><h4>Facebook e Instagram Ads</h4><p>Anuncios a usuarios de iPhone de 18 a 40 años en Panamá.</p></article>
+      <article class="plat reveal"><span class="plat__role">Intención</span><h4>Google Search</h4><p>Búsquedas como «powerbank MagSafe con soporte» o «soporte para iPhone para videollamadas».</p></article>
+      <article class="plat reveal"><span class="plat__role">Profesionales</span><h4>LinkedIn</h4><p>Uso del soporte en videollamadas y trabajo remoto.</p></article>
+      <article class="plat reveal"><span class="plat__role">Atención y venta</span><h4>WhatsApp Business</h4><p>Chatbot de dudas, cotización y seguimiento de pedidos.</p></article>
+      <article class="plat reveal"><span class="plat__role">Alcance</span><h4>Marketplaces</h4><p>Fichas con la tabla de compatibilidad por modelo de teléfono.</p></article>
+    </div>
+
+    <h3 class="subhead reveal">Campañas de posicionamiento</h3>
+    <ol class="timeline">
+      <li class="reveal"><span class="timeline__n">1</span><div><h4>Preventa</h4><p>Cuatro semanas antes del lanzamiento: teaser del «modo trípode», lista de espera y grabado personalizado para las primeras unidades.</p></div></li>
+      <li class="reveal"><span class="timeline__n">2</span><div><h4>Lanzamiento</h4><p>Evento con creadores, reseñas publicadas el mismo día y paquetes con cable o funda.</p></div></li>
+      <li class="reveal"><span class="timeline__n">3</span><div><h4>Sostenimiento</h4><p>Historias reales de clientes, campaña de recompra y reciclaje, y un reto mensual de contenido con #UnSoloGesto.</p></div></li>
+    </ol>
+
+    <div class="cards3 cards3--tight">
+      <article class="card reveal"><h3>Página web y tienda</h3><p>Catálogo del producto en sus tres colores, tabla de compatibilidad, preventa, política de garantía y recompra, y un blog con guías de uso.</p></article>
+      <article class="card reveal"><h3>Redes y newsletter</h3><p>Tres publicaciones por semana por red con calendario mensual. Un boletín mensual con consejos de uso y novedades del producto.</p></article>
+      <article class="card reveal"><h3>Chatbot y CRM</h3><p>El chatbot de WhatsApp responde qué teléfonos son compatibles con el imán, cómo usar la carga de paso y el estado de la garantía. Todo se registra en un CRM único.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EMPRESA ============ -->
+<section class="sec" id="empresa">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow reveal">La empresa</p>
+      <h2 class="reveal">ReVault Labs, S.A.</h2>
+      <p class="sec__sub reveal">Sociedad anónima panameña de hardware de consumo: diseña en Panamá y fabrica por contrato. El nombre viene de <em>reversible</em>: todo se puede deshacer, reparar o reciclar.</p>
+    </header>
+
+    <div class="mv">
+      <article class="mv__card reveal"><p class="eyebrow">Misión</p><p>Crear accesorios que reúnen energía y soporte en un solo equipo reparable, para que un creador de contenido o un profesional remoto no pierda tiempo cargando piezas sueltas.</p></article>
+      <article class="mv__card reveal"><p class="eyebrow">Visión</p><p>Ser en 2031 la marca centroamericana de referencia en accesorios móviles reversibles: que se pueden reparar, reemplazar y reciclar.</p></article>
+    </div>
+
+    <div class="values">
+      <div class="value reveal"><b>Reversibilidad</b><span>Todo se puede deshacer, reparar o reciclar.</span></div>
+      <div class="value reveal"><b>Simplicidad</b><span>Un solo gesto convierte el cargador en soporte y se entiende sin manual.</span></div>
+      <div class="value reveal"><b>Honestidad técnica</b><span>Decimos qué teléfonos son compatibles con el imán y cuáles necesitan cable.</span></div>
+      <div class="value reveal"><b>Sostenibilidad</b><span>Materiales reciclados, piezas reemplazables y recompra.</span></div>
+      <div class="value reveal"><b>Colaboración</b><span>El diseño se prueba con creadores y estudiantes antes de fabricarse.</span></div>
+    </div>
+
+    <h3 class="subhead reveal">Objetivos</h3>
+    <p class="goal reveal"><strong>General.</strong> Diseñar un plan estratégico para crear ReVault Labs, una empresa de tecnología enfocada en la gestión de recursos de información y comunicación empresarial, con PIVOT P1-10K como producto inicial.</p>
+    <ol class="goals">
+      <li class="reveal">Analizar el entorno tecnológico y las necesidades del mercado: compatibilidad con MagSafe y Qi2, oferta de la competencia y demanda de creadores y profesionales.</li>
+      <li class="reveal">Definir la estructura organizativa y los recursos humanos: 13 puestos en cuatro gerencias y tres equipos, con una contratación inicial de 6.</li>
+      <li class="reveal">Establecer estrategias de gestión de la información y la comunicación interna: un CRM único, un tablero de indicadores y reuniones semanales.</li>
+      <li class="reveal">Elaborar un plan de implementación tecnológica sostenible: diseño modular y reparable, reciclaje y recompra, empaque reciclable.</li>
+      <li class="reveal">Evaluar los recursos financieros y técnicos: presupuesto de seis meses, costo por unidad y punto de equilibrio.</li>
+    </ol>
+
+    <h3 class="subhead reveal">Estructura organizativa</h3>
+    <div class="org">
+      <figure class="org__fig reveal">
+        <img src="assets/img/organigrama.png" alt="Organigrama: un director general y cuatro gerencias (Tecnología, Comunicación y Marketing, Recursos Humanos, Financiero) coordinan a 13 personas" loading="lazy">
+      </figure>
+      <ul class="org__list reveal">
+        <li><b>Dirección General</b><span>Estrategia, alianzas con fabricantes y creadores, representación legal.</span></li>
+        <li><b>Tecnología</b><span>Diseño del producto, firmware, pruebas de calor y de soporte, certificaciones.</span></li>
+        <li><b>Comunicación y Marketing</b><span>Marca, redes, tienda en línea, chatbot y CRM, alianzas con creadores.</span></li>
+        <li><b>Recursos Humanos</b><span>Contratación, planilla, capacitación y comunicación interna.</span></li>
+        <li><b>Finanzas</b><span>Presupuesto, costo por unidad, compra de celdas y componentes, ITBMS e indicadores de rentabilidad.</span></li>
+      </ul>
+    </div>
+    <p class="note reveal">Los primeros seis meses arrancan con 6 de los 13 puestos: director general, gerentes de Tecnología, Comunicación y Marketing y Financiero, un ingeniero de hardware y producto, y un agente de soporte. Los otros 7 se contratan cuando las ventas lo permitan.</p>
+  </div>
+</section>
+
+<!-- ============ PRESUPUESTO ============ -->
+<section class="sec sec--tint" id="presupuesto">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow reveal">Recursos y presupuesto</p>
+      <h2 class="reveal">Seis meses, de enero a junio de 2027</h2>
+      <p class="sec__sub reveal">Todos los montos son estimaciones del equipo, en dólares; cada rubro debe confirmarse con cotizaciones antes de ejecutarse.</p>
+    </header>
+
+    <div class="budget">
+      <div class="budget__total reveal">
+        <span>Inversión inicial estimada</span>
+        <b>US$ <i data-count="202719" data-format="n" id="budgetTotal">0</i></b>
+        <small>Equipo inicial de 6 personas. Incluye 10 % de contingencia (US$18,429)</small>
+      </div>
+      <div class="budget__bars" id="budgetBars" role="list"></div>
+    </div>
+
+    <div class="dual">
+      <article class="panel reveal">
+        <h3>Infraestructura y primer lote</h3>
+        <table class="mini">
+          <tr><td>Oficina flexible (6 meses × 1,200)</td><td>7,200</td></tr>
+          <tr><td>6 laptops y periféricos</td><td>7,200</td></tr>
+          <tr><td>Teléfonos de prueba</td><td>4,500</td></tr>
+          <tr><td>Laboratorio (analizador, cámara térmica, soldadura)</td><td>6,000</td></tr>
+          <tr><td>Prototipado: 3 rondas de PCB, 3D y CNC</td><td>12,000</td></tr>
+          <tr><td>Certificaciones y pruebas</td><td>18,000</td></tr>
+          <tr><td>Moldes y herramental</td><td>10,000</td></tr>
+          <tr><td>Licencias y nube</td><td>2,700</td></tr>
+          <tr><td>Lote piloto: 300 unidades × US$25</td><td>7,500</td></tr>
+          <tr class="mini__sum"><td>Total</td><td>75,100</td></tr>
+        </table>
+      </article>
+      <article class="panel reveal">
+        <h3>Planilla: 6 puestos al inicio</h3>
+        <table class="mini">
+          <tr><td>Salarios brutos (9,900 × 6)</td><td>59,400</td></tr>
+          <tr><td>Cuota patronal CSS (13.25 % y 14.25 %)</td><td>8,267</td></tr>
+          <tr><td>Seguro educativo (1.5 %)</td><td>891</td></tr>
+          <tr><td>Riesgos profesionales (≈0.98 %)</td><td>582</td></tr>
+          <tr><td>Décimo tercer mes (provisión)</td><td>4,950</td></tr>
+          <tr><td>Vacaciones (provisión)</td><td>5,400</td></tr>
+          <tr class="mini__sum"><td>Total</td><td>79,490</td></tr>
+        </table>
+        <p class="mini__note">Los sueldos son propuestas del equipo para una empresa nueva, no datos de mercado verificados. Los otros 7 puestos sumarían US$8,150 mensuales en salarios brutos cuando se contraten.</p>
+      </article>
+      <article class="panel reveal">
+        <h3>Marketing y capacitación</h3>
+        <table class="mini">
+          <tr><td>Dominio, hosting y tienda</td><td>1,500</td></tr>
+          <tr><td>Foto y video de producto</td><td>2,500</td></tr>
+          <tr><td>Campañas pagadas (6 meses × 1,500)</td><td>9,000</td></tr>
+          <tr><td>Creadores y unidades de prueba</td><td>3,500</td></tr>
+          <tr><td>Chatbot y CRM</td><td>1,200</td></tr>
+          <tr><td>Evento de lanzamiento</td><td>2,000</td></tr>
+          <tr class="mini__sum"><td>Marketing</td><td>19,700</td></tr>
+          <tr><td>Formación técnica, comunicación e inglés</td><td>5,500</td></tr>
+          <tr class="mini__sum"><td>Capacitación</td><td>5,500</td></tr>
+        </table>
+      </article>
+    </div>
+
+    <div class="be reveal" id="breakeven">
+      <div class="be__head">
+        <h3>Punto de equilibrio</h3>
+        <p>El precio regular deja un margen bruto de <strong>US$17.05 por unidad</strong>. Elige el equipo y mueve las ventas mensuales para ver cuánto de la planilla se cubre.</p>
+      </div>
+      <div class="be__team" role="radiogroup" aria-label="Tamaño del equipo">
+        <button role="radio" class="is-on" aria-checked="true" data-t="ini">Equipo inicial · 6 personas</button>
+        <button role="radio" aria-checked="false" data-t="full">Equipo completo · 13 personas</button>
+      </div>
+      <label class="be__ctl">Unidades vendidas al mes: <b id="beUnits">780</b>
+        <input type="range" id="beRange" min="0" max="1500" step="10" value="780">
+      </label>
+      <div class="be__out">
+        <div class="be__gauge"><i id="beFill"></i><span class="be__mark" id="beMark"><em id="beMarkTxt">780</em></span></div>
+        <div class="be__nums">
+          <div><span>Margen bruto mensual</span><b id="beMargin">US$ 0</b></div>
+          <div><span id="bePctLbl">Planilla mensual cubierta</span><b id="bePct">0 %</b></div>
+          <div><span id="beMonthsLbl">Meses para recuperar la inversión</span><b id="beMonths">—</b></div>
+        </div>
+      </div>
+      <p class="note" id="beNote"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KPIs ============ -->
+<section class="sec" id="kpis">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow reveal">Evaluación del proyecto</p>
+      <h2 class="reveal">Cómo sabremos si funciona</h2>
+      <p class="sec__sub reveal">Un tablero de indicadores que cubre los cuatro aspectos de la rúbrica y dos más propios del producto. Las metas son propuestas del equipo para el primer semestre y se ajustarán con datos reales.</p>
+    </header>
+
+    <div class="kpi-filter reveal" role="group" aria-label="Filtrar indicadores">
+      <button class="is-on" data-f="all">Todos</button>
+      <button data-f="Satisfacción">Satisfacción</button>
+      <button data-f="Comunicación">Comunicación</button>
+      <button data-f="Rentabilidad">Rentabilidad</button>
+      <button data-f="Producto">Producto y planes</button>
+    </div>
+    <div class="kpis" id="kpis-grid"></div>
+    <p class="note reveal">La satisfacción se mide con encuestas por WhatsApp y correo; los tiempos de respuesta y los pedidos salen del CRM; la rentabilidad, de la tienda en línea y de la contabilidad.</p>
+  </div>
+</section>
+
+<!-- ============ CONCLUSIONES ============ -->
+<section class="sec sec--tint" id="conclusiones">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow reveal">Conclusiones</p>
+      <h2 class="reveal">Productividad, innovación y competitividad</h2>
+    </header>
+    <div class="cards3">
+      <article class="card reveal"><h3>Productividad</h3><p>Un CRM único y un tablero de indicadores evitan que ventas, soporte y producto trabajen con datos distintos; el mismo CRM mide la satisfacción y los tiempos de respuesta.</p></article>
+      <article class="card reveal"><h3>Innovación</h3><p>Unir batería y soporte en un cuerpo reparable, con cable desmontable y programa de reciclaje, es la propuesta de PIVOT P1-10K. Como el mercado ya tiene soportes, la novedad está en la robustez y la reparabilidad, y debe validarse con pruebas.</p></article>
+      <article class="card reveal"><h3>Competitividad</h3><p>Publicar qué teléfonos son compatibles con el imán y la carga inalámbrica convierte una limitación técnica en confianza, y la idea de reversibilidad da una marca coherente de la energía al fin de vida.</p></article>
+    </div>
+    <div class="limits reveal">
+      <h3>Lo que todavía no sabemos</h3>
+      <ul>
+        <li>Con un precio de US$39.99 a US$44.99 y un costo estimado de US$25, el margen es de unos US$17 por unidad.</li>
+        <li>La inversión de US$202,719 depende de unas 780 ventas mensuales con el equipo inicial (y de unas 1,420 con el equipo completo), cifras que aún no están validadas con clientes.</li>
+        <li>El calor de la carga inalámbrica debe probarse en un prototipo.</li>
+        <li>Los competidores ya ofrecen soporte: la ventaja del soporte robusto hay que demostrarla.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALERÍA ============ -->
+<section class="sec" id="galeria">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow reveal">Galería</p>
+      <h2 class="reveal">PIVOT P1-10K en imágenes</h2>
+      <p class="sec__sub reveal">Renders ilustrativos del concepto, generados con IA; no son un prototipo físico. Haz clic en una imagen para verla completa.</p>
+    </header>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<!-- ============ EQUIPO ============ -->
+<section class="sec sec--tint" id="equipo">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow reveal">Equipo</p>
+      <h2 class="reveal">El equipo</h2>
+      <p class="sec__sub reveal">Gerencia de Recursos Tecnológicos de Información y Comunicación · Profesora Susan Oliva</p>
+    </header>
+    <div class="team">
+      <article class="member reveal"><span class="member__av" data-i="DB"></span><h4>Derek Britton</h4><p>Integrante</p></article>
+      <article class="member reveal"><span class="member__av" data-i="GS"></span><h4>Giancarlo Santillana</h4><p>Integrante</p></article>
+      <article class="member reveal"><span class="member__av" data-i="AJ"></span><h4>Adrián Jiménez</h4><p>Integrante</p></article>
+      <article class="member reveal"><span class="member__av" data-i="SV"></span><h4>Sebastián Vejarano</h4><p>Integrante</p></article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div>
+      <a class="brand" href="#inicio"><svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#logo-mark"/></svg><span>ReVault<em>Labs</em></span></a>
+      <p class="foot__tag">Carga. Sostiene. Te acompaña.</p>
+      <div class="foot__logos">
+        <img src="assets/img/utp-logo.png" alt="Universidad Tecnológica de Panamá" width="84" height="84">
+        <img src="assets/img/fisc-logo.png" alt="Facultad de Ingeniería de Sistemas Computacionales" width="84" height="84">
+      </div>
+      <p class="foot__uni">Universidad Tecnológica de Panamá · Facultad de Ingeniería de Sistemas Computacionales · Licenciatura en Desarrollo y Gestión de Software</p>
+    </div>
+    <div>
+      <h4>Fuentes consultadas</h4>
+      <p class="foot__src">Consultadas el 12 de noviembre de 2026.</p>
+      <ul>
+        <li><a href="https://spectrum.ieee.org/reversible-computing" target="_blank" rel="noopener">Reversible Computing Escapes the Lab in 2025, IEEE Spectrum</a></li>
+        <li><a href="https://www.belkin.com/company/blog/iphone-17-fast-charging-usb-c-upgrade/" target="_blank" rel="noopener">Carga rápida del iPhone 17, Belkin</a></li>
+        <li>Competencia: <a href="https://www.esrtech.com/products/qi2-magslim-power-bank-5k" target="_blank" rel="noopener">ESR</a> y <a href="https://desertcart.sg/products/540207174-ugreen-magsafe-power-bank-10000mah-wireless-portable-charger-15w-kickstand" target="_blank" rel="noopener">UGREEN</a>; Apple, Anker y Belkin según el Laboratorio 2</li>
+        <li>Cuota patronal de la CSS: <a href="https://www.tvn-2.com/nacionales/reformas-a-la-css-aumento-escalonado-cuota-patronal-caja-de-seguro-social_1_2182102.html" target="_blank" rel="noopener">TVN Noticias</a> y <a href="https://morimor.com/es/la-ley-462-del-18-de-marzo-de-2025-introduce-varias-reformas-importantes-a-la-caja-de-seguro-social-css-de-panama" target="_blank" rel="noopener">Morimor, Ley 462 de 2025</a></li>
+        <li>Laboratorio 2: PIVOT P1-10K (Britton y Santillana)</li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot__end">Proyecto académico de GRTIC. ReVault Labs, S.A. es una empresa ficticia y las cifras son estimaciones del equipo.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
